@@ -11,11 +11,11 @@
 
 ```mermaid
 flowchart LR
-  A[① 노션에 자료집 작성] --> B[② Claude / Aside에<br>노션 내용 + 링크 입력]
-  B --> C[내용 JSON 채우기]
-  C --> D[build_guide.py 실행<br>HTML + zip 생성]
-  D --> E[③ 개발팀에 zip 전달]
-  E --> F[/guide/slug 배포]
+  A["① 노션에 자료집 작성"] --> B["② Claude / Aside에<br>노션 내용 + 링크 입력"]
+  B --> C["내용 JSON 채우기"]
+  C --> D["build_guide.py 실행<br>HTML + zip 생성"]
+  D --> E["③ 개발팀에 zip 전달"]
+  E --> F["/guide/slug 배포"]
 ```
 
 | 단계 | 누가 | 결과물 |
