@@ -1,0 +1,533 @@
+{
+  "_안내": "자료집 1편의 내용 파일. build_guide.py가 이 파일을 읽어 HTML을 만든다. 텍스트 안의 <b>, <br>만 HTML로 허용.",
+  "slug": "intern-jobs-2026-12",
+  "title": "12월 인턴·신입 채용공고 20개",
+  "description": "12월 인턴·신입 채용공고 20개와 추천 채용 사이트 10곳을 한 번에 모았어요.",
+  "source_note": "노션 \"12월 인턴·신입 채용공고 20개\" (2026.12.03 게시물 기준)",
+  "hero": {
+    "tag": "30초 테스트 · 12월 채용공고 모음",
+    "intro": "12월 인턴·신입 채용공고 20개와 추천 채용 사이트 10곳을 한 번에 모았어요. 질문 2개에 답하면 <b>나에게 맞는 공고 2개</b>부터 알려드려요.",
+    "notice": "📌 2026년 12월 3일 게시물 기준. 공고는 조기 마감되거나 일정이 변경될 수 있으니 지원 전 기업 채용 페이지에서 모집 상태·지원 자격·마감 시각을 반드시 확인해 주세요."
+  },
+  "jump_label": "테스트 없이 바로 보기",
+  "quiz": {
+    "title": "CareerMizing 12월 공고 찾기 테스트",
+    "questions": [
+      {
+        "text": "가장 관심 있는 분야는 어디예요?",
+        "key": "type",
+        "options": [
+          {
+            "v": "mkt",
+            "emoji": "📣",
+            "label": "마케팅·광고"
+          },
+          {
+            "v": "sales",
+            "emoji": "🤝",
+            "label": "영업·세일즈"
+          },
+          {
+            "v": "biz",
+            "emoji": "🗂",
+            "label": "인사·경영지원·금융"
+          },
+          {
+            "v": "prod",
+            "emoji": "🏭",
+            "label": "생산·공정·품질"
+          },
+          {
+            "v": "elec",
+            "emoji": "⚡",
+            "label": "전기·기계·에너지"
+          },
+          {
+            "v": "rnd",
+            "emoji": "🧪",
+            "label": "연구개발·IT"
+          }
+        ]
+      },
+      {
+        "text": "지원할 때 가장 신경 쓰이는 건?",
+        "key": "tip",
+        "options": [
+          {
+            "v": "due",
+            "emoji": "⏰",
+            "label": "마감 일정"
+          },
+          {
+            "v": "conv",
+            "emoji": "🔁",
+            "label": "정규직 전환 여부"
+          },
+          {
+            "v": "qual",
+            "emoji": "✅",
+            "label": "지원 자격"
+          },
+          {
+            "v": "doc",
+            "emoji": "✍️",
+            "label": "이력서·자소서 작성"
+          }
+        ]
+      }
+    ],
+    "types": {
+      "mkt": {
+        "title": "📣 마케팅·광고형",
+        "desc": "12월 공고 중 마케팅·광고 직무예요. LG에너지솔루션 영업·마케팅(일본 담당) 신입도 함께 보세요.",
+        "links": [
+          {
+            "name": "에코마케팅",
+            "desc": "퍼포먼스 마케팅 · 인턴·신입 · 마감 12/10(목)",
+            "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583562"
+          },
+          {
+            "name": "이노션",
+            "desc": "옥외광고사업 지원 · 체험형 인턴 · 마감 12/13(일)",
+            "url": "https://innocean.recruiter.co.kr/career/jobs/136336"
+          }
+        ]
+      },
+      "sales": {
+        "title": "🤝 영업·세일즈형",
+        "desc": "영업 공고는 삼진제약 ETC 영업, LG에너지솔루션 영업·마케팅까지 모두 4개예요.",
+        "links": [
+          {
+            "name": "hy",
+            "desc": "영업관리 · 인턴 · 마감 12/8(화)",
+            "url": "https://recruit.incruit.com/hyrecruit/job/2611260019"
+          },
+          {
+            "name": "메디테라피",
+            "desc": "글로벌 B2B 세일즈 · 인턴 · 마감 12/14(월)",
+            "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50461983?sc=640"
+          }
+        ]
+      },
+      "biz": {
+        "title": "🗂 인사·경영지원형",
+        "desc": "OK금융그룹(기업·개인금융, 경영관리), 한국ESG기준원(책임투자팀) 공고도 함께 보세요.",
+        "links": [
+          {
+            "name": "현대모비스",
+            "desc": "인사·총무운영 및 노무 · 신입 · 마감 12/11(금)",
+            "url": "https://linkareer.com/activity/368636"
+          },
+          {
+            "name": "롯데글로벌로지스",
+            "desc": "물류운영·인사·법무 · 전환형 인턴 · 마감 12/14(월)",
+            "url": "https://recruit.lotte.co.kr/apply/announcement/detail/22010695"
+          }
+        ]
+      },
+      "prod": {
+        "title": "🏭 생산·품질형",
+        "desc": "화신, 서울우유, 한미약품도 생산·설비 직무를 뽑고 있어요.",
+        "links": [
+          {
+            "name": "앰코테크놀로지코리아",
+            "desc": "공정·품질·설비 · 신입 · 마감 12/6(일)",
+            "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=187076"
+          },
+          {
+            "name": "코닝정밀소재",
+            "desc": "제조·기술·품질·인프라 · 신입 · 마감 12/15(화)",
+            "url": "https://www.gist.ac.kr/kr/html/sub06/060104.html?GotoPage=1&mode=V&no=224897"
+          }
+        ]
+      },
+      "elec": {
+        "title": "⚡ 전기·기계형",
+        "desc": "20개 중 마감이 가장 빠른 분야예요. 서울우유(생산관리·전기·환경)도 함께 보세요.",
+        "links": [
+          {
+            "name": "서울도시가스",
+            "desc": "기술직 · 연계형 인턴 · 마감 12/5(토)",
+            "url": "https://lab.incruit.com/jobs/2611260003840"
+          },
+          {
+            "name": "인천공항에너지",
+            "desc": "기계·전기 · 신입 · 마감 12/9(수)",
+            "url": "https://lab.incruit.com/jobs/2611240001108"
+          }
+        ]
+      },
+      "rnd": {
+        "title": "🧪 연구개발·IT형",
+        "desc": "KATRI시험연구원(화학·바이오·전기전자) 인턴 공고도 함께 보세요.",
+        "links": [
+          {
+            "name": "캐논코리아",
+            "desc": "연구개발·IT개발운영 · 연계형 인턴 · 마감 12/15(화)",
+            "url": "https://recruit.lotte.co.kr/apply/announcement/detail/22012966"
+          },
+          {
+            "name": "현대모비스",
+            "desc": "EPB시스템 설계 · 신입 · 마감 12/14(월)",
+            "url": "https://careers.mobis.com/jobs-view?seq=4219"
+          }
+        ]
+      }
+    },
+    "tips": {
+      "due": "이번 20개 공고는 12/5(토)부터 12/16(수) 사이에 마감돼요. 마감일이 빠른 공고부터 서류를 준비하고, 마감 시각은 기업 채용 페이지에서 꼭 확인하세요.",
+      "conv": "채용형·연계형·전환형 인턴은 공고마다 전환 조건이 달라요. 목록의 형태 표시를 먼저 보고, 원문에서 전환 조건을 확인하세요.",
+      "qual": "인턴·신입 구분과 필수 자격부터 확인하세요. 지원 자격과 근무 가능 여부가 맞지 않으면 비교 대상에서 빼는 게 빨라요.",
+      "doc": "공고의 업무 한 줄과 직접 해본 경험 하나를 메모해두면 이력서·자소서에 바로 쓸 수 있어요. 실제 하지 않은 행동이나 확인되지 않은 성과는 넣지 마세요."
+    },
+    "shareText": "나는 {유형}! 12월 인턴·신입 공고 찾기 테스트 해보기",
+    "nextLabel": "12월 공고 20개 전체 보기 ↓",
+    "nextHref": "#s1",
+    "resultLabels": [
+      "① 먼저 볼 12월 공고 2개",
+      "② 꼭 확인할 것"
+    ]
+  },
+  "sections": [
+    {
+      "type": "list",
+      "nav": "문과 공고",
+      "title": "문과 계열 추천 채용공고 10개",
+      "desc": "'공고'를 눌러 상세 내용을 확인하고, 열리지 않으면 '대체 링크'를 이용하세요. 직무는 전체 모집 분야 중 일부예요.",
+      "summary": "문과 계열 공고 10개 · 마감 빠른 순",
+      "open": true,
+      "items": [
+        {
+          "name": "OK금융그룹",
+          "tag": "채용형 인턴",
+          "desc": "기업·개인금융, 경영관리",
+          "deadline": "12/6(일)",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616713",
+          "alt_url": "https://biz.kookmin.ac.kr/community/notice/5999?pn=0&sc=",
+          "button": "공고"
+        },
+        {
+          "name": "hy",
+          "tag": "인턴",
+          "desc": "영업관리",
+          "deadline": "12/8(화)",
+          "url": "https://recruit.incruit.com/hyrecruit/job/2611260019",
+          "alt_url": "https://job.pusan.ac.kr/ko/recruit/board/view/118722",
+          "button": "공고"
+        },
+        {
+          "name": "에코마케팅",
+          "tag": "인턴·신입",
+          "desc": "퍼포먼스 마케팅",
+          "deadline": "12/10(목)",
+          "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583562",
+          "alt_url": "https://lab.incruit.com/jobs/2611230004692",
+          "button": "공고"
+        },
+        {
+          "name": "현대모비스",
+          "tag": "신입",
+          "desc": "인사·총무운영 및 노무",
+          "deadline": "12/11(금)",
+          "url": "https://linkareer.com/activity/368636",
+          "alt_url": "https://careers.mobis.com/jobs",
+          "button": "공고"
+        },
+        {
+          "name": "이노션",
+          "tag": "체험형 인턴",
+          "desc": "옥외광고사업 지원",
+          "deadline": "12/13(일)",
+          "url": "https://innocean.recruiter.co.kr/career/jobs/136336",
+          "alt_url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50472626?sc=622",
+          "button": "공고"
+        },
+        {
+          "name": "삼진제약",
+          "tag": "인턴",
+          "desc": "ETC 영업",
+          "deadline": "12/13(일)",
+          "url": "https://secure.jasoseol.com/recruit/107503",
+          "alt_url": "https://jasoseol.com/intern/107503",
+          "button": "공고"
+        },
+        {
+          "name": "롯데글로벌로지스",
+          "tag": "전환형 인턴",
+          "desc": "물류운영·인사·법무",
+          "deadline": "12/14(월)",
+          "url": "https://recruit.lotte.co.kr/apply/announcement/detail/22010695",
+          "alt_url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463913",
+          "button": "공고"
+        },
+        {
+          "name": "메디테라피",
+          "tag": "인턴",
+          "desc": "글로벌 B2B 세일즈",
+          "deadline": "12/14(월)",
+          "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50461983?sc=640",
+          "alt_url": "https://zighang.com/recruitment/bcb43e7e-a286-4c62-96a7-9b14bf078932",
+          "button": "공고"
+        },
+        {
+          "name": "한국ESG기준원",
+          "tag": "인턴",
+          "desc": "책임투자팀",
+          "deadline": "12/15(화)",
+          "url": "https://recruit.incruit.com/cgs/job/2611190005",
+          "alt_url": "https://lab.incruit.com/jobs/2612010002471",
+          "button": "공고"
+        },
+        {
+          "name": "LG에너지솔루션",
+          "tag": "신입",
+          "desc": "영업·마케팅(일본 담당)",
+          "deadline": "12/16(수)",
+          "url": "https://careers.lg.com/apply/detail?id=1002452",
+          "alt_url": "https://www.zighang.com/recruitment/5b909190-33ed-4a03-8d82-7728985e391f",
+          "button": "공고"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "nav": "이과 공고",
+      "title": "이과 계열 추천 채용공고 10개",
+      "desc": "공고 링크가 막혀 있다면 대체 링크를 확인해주세요.",
+      "summary": "이과 계열 공고 10개 · 마감 빠른 순",
+      "open": true,
+      "items": [
+        {
+          "name": "서울도시가스",
+          "tag": "연계형 인턴",
+          "desc": "기술직",
+          "deadline": "12/5(토)",
+          "url": "https://lab.incruit.com/jobs/2611260003840",
+          "alt_url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=186822",
+          "button": "공고"
+        },
+        {
+          "name": "화신",
+          "tag": "연계형 인턴",
+          "desc": "생산기술·설비보전",
+          "deadline": "12/6(일)",
+          "url": "https://hwashin.ninehire.site/job_posting/T4qhLBHv",
+          "alt_url": "https://hwashin.ninehire.site/apply",
+          "button": "공고"
+        },
+        {
+          "name": "앰코테크놀로지코리아",
+          "tag": "신입",
+          "desc": "공정·품질·설비",
+          "deadline": "12/6(일)",
+          "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=187076",
+          "alt_url": "https://www.gist.ac.kr/kr/html/sub06/060104.html?GotoPage=1&mode=V&no=224840",
+          "button": "공고"
+        },
+        {
+          "name": "서울우유",
+          "tag": "신입(인턴 평가 후 전환)",
+          "desc": "생산관리·전기·환경",
+          "deadline": "12/7(월)",
+          "url": "https://jobs.ac.kr/recruit-detail/1996972",
+          "alt_url": "https://m.seoulmilk.co.kr/enterprise/company/recruit_list.sm",
+          "button": "공고"
+        },
+        {
+          "name": "인천공항에너지",
+          "tag": "신입",
+          "desc": "기계·전기",
+          "deadline": "12/9(수)",
+          "url": "https://lab.incruit.com/jobs/2611240001108",
+          "alt_url": "https://www.iae.co.kr/intro/job/index",
+          "button": "공고"
+        },
+        {
+          "name": "한미약품",
+          "tag": "신입",
+          "desc": "생산설비 검증",
+          "deadline": "12/13(일)",
+          "url": "https://www.gist.ac.kr/site/kr/html/sub06/061202.html?GotoPage=1&mode=V&no=224872",
+          "alt_url": "https://hanmi.recruiter.co.kr",
+          "button": "공고"
+        },
+        {
+          "name": "KATRI시험연구원",
+          "tag": "인턴",
+          "desc": "화학·바이오·전기전자",
+          "deadline": "12/14(월)",
+          "url": "https://katri.recruiter.co.kr/career/jobs/134891",
+          "alt_url": "https://keyspk.com/jobs/7330",
+          "button": "공고"
+        },
+        {
+          "name": "현대모비스",
+          "tag": "신입",
+          "desc": "EPB시스템 설계",
+          "deadline": "12/14(월)",
+          "url": "https://careers.mobis.com/jobs-view?seq=4219",
+          "alt_url": "https://lab.incruit.com/jobs/2612020003691",
+          "button": "공고"
+        },
+        {
+          "name": "코닝정밀소재",
+          "tag": "신입",
+          "desc": "제조·기술·품질·인프라",
+          "deadline": "12/15(화)",
+          "url": "https://www.gist.ac.kr/kr/html/sub06/060104.html?GotoPage=1&mode=V&no=224897",
+          "alt_url": "https://materials.careerlink.kr/",
+          "button": "공고"
+        },
+        {
+          "name": "캐논코리아",
+          "tag": "연계형 인턴",
+          "desc": "연구개발·IT개발운영",
+          "deadline": "12/15(화)",
+          "url": "https://recruit.lotte.co.kr/apply/announcement/detail/22012966",
+          "alt_url": "https://job.pusan.ac.kr/ko/recruit/board/view/118729",
+          "button": "공고"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "nav": "추천 사이트",
+      "title": "인턴·신입 공고 추천 사이트 10곳",
+      "desc": "공고 20개 외에도 더 많은 기회를 찾고 싶다면 아래 사이트를 활용해 보세요.",
+      "summary": "사이트 10곳 전체 보기",
+      "open": false,
+      "items": [
+        {
+          "name": "링커리어 채용홈",
+          "desc": "대학생·신입 대상 인턴을 둘러보고 싶을 때. 관심 직무를 검색하고 체험형·채용전환형 공고를 비교해보세요.",
+          "url": "https://linkareer.com/recruit-home",
+          "button": "열기"
+        },
+        {
+          "name": "잡코리아 신입·인턴 채용관",
+          "desc": "마케팅·인사처럼 관심 직무의 공고를 모아 보고 싶을 때. 관심 직무를 선택해 여러 회사의 담당 업무를 비교해보세요.",
+          "url": "https://www.jobkorea.co.kr/Theme/entry-level-internship",
+          "button": "열기"
+        },
+        {
+          "name": "사람인",
+          "desc": "희망 직무와 출퇴근 가능한 지역을 함께 보고 싶을 때. '마케팅 인턴'처럼 직무명을 입력하고 근무지역을 좁혀보세요.",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/public/list",
+          "button": "열기"
+        },
+        {
+          "name": "자소설닷컴",
+          "desc": "대기업·중견기업 인턴의 지원 일정을 챙기고 싶을 때. 채용달력에서 마감일을 보고, 공고를 열어 자소서 문항을 확인해보세요.",
+          "url": "https://jasoseol.com/",
+          "button": "열기"
+        },
+        {
+          "name": "그룹바이 인턴 채용관",
+          "desc": "스타트업 인턴을 찾으면서 팀 규모와 투자 단계를 함께 보고 싶을 때. 인턴 전용 페이지에서 관심 직무를 찾고, 공고 옆 회사 프로필을 확인해보세요.",
+          "url": "https://groupby.kr/jobs/internship",
+          "button": "열기"
+        },
+        {
+          "name": "원티드",
+          "desc": "IT·서비스 기업에서 마케팅·운영 같은 실무 인턴을 찾아보고 싶을 때. '글로벌 마케팅 인턴'처럼 구체적인 직무명으로 검색하고 담당 업무와 근무 기간을 확인해보세요.",
+          "url": "https://www.wanted.co.kr/",
+          "button": "열기"
+        },
+        {
+          "name": "캐치 인턴 채용공고",
+          "desc": "체험형·채용연계형 인턴 공고를 보면서 지원할 기업도 조사하고 싶을 때. 공고에서 인턴 유형을 확인하고, 관심 기업의 기업분석 리포트도 찾아보세요.",
+          "url": "https://www.catch.co.kr/NCS/RecruitSearch?theme=116",
+          "button": "열기"
+        },
+        {
+          "name": "슈퍼루키",
+          "desc": "외국계 기업 인턴을 찾아보고 싶을 때. 'Marketing Intern', 'HR Intern'처럼 영문 직무명도 써보세요.",
+          "url": "https://www.superookie.com/jobs",
+          "button": "열기"
+        },
+        {
+          "name": "잡알리오",
+          "desc": "공기업·공공기관 청년인턴을 찾고 싶을 때. 고용형태에서 '청년인턴(체험형)'과 '청년인턴(채용형)'을 확인하세요.",
+          "url": "https://job.alio.go.kr/mobile2021/recruit/recruit.do",
+          "button": "열기"
+        },
+        {
+          "name": "고용24",
+          "desc": "거주지나 통학 동선 근처에서 일하고 싶을 때. '일자리 찾기'에서 근무지역을 고르고 관심 업무를 검색해보세요.",
+          "url": "https://m.work24.go.kr/",
+          "button": "열기"
+        }
+      ]
+    },
+    {
+      "type": "criteria",
+      "nav": "비교 방법",
+      "title": "관심 공고 3개 비교하기",
+      "desc": "아래 순서대로 비교하면 지원 순서가 정해져요.",
+      "items": [
+        {
+          "title": "지원할 수 있나요?",
+          "desc": "지원 자격과 근무 가능 여부(근무지·시작일·근무 기간)를 먼저 확인하세요."
+        },
+        {
+          "title": "하고 싶은 일과 내 경험이 맞나요?",
+          "desc": "관심 있는 담당 업무와 연결할 수 있는 실제 경험을 비교해 보세요."
+        },
+        {
+          "title": "마감 안에 준비할 수 있나요?",
+          "desc": "마감일과 준비 시간을 고려해 지원 순서를 정해 보세요."
+        }
+      ],
+      "note": "메모장에 공고 3개를 나란히 적어 비교해 보세요. 적을 항목: 회사·직무와 원문 링크 / 채용 형태·전환 조건 / 필수 자격 충족 여부 / 근무지·시작일·근무 기간 / 관심 있는 담당 업무 한 줄 / 연결할 실제 경험 하나 / 마감 날짜·시각 / 제출 서류 및 양식 / 지원 우선순위와 이유"
+    }
+  ],
+  "checklist": {
+    "nav": "확인할 것",
+    "title": "지원 전 확인할 것",
+    "items": [
+      "기업 채용 페이지에서 모집 상태와 마감 시각",
+      "인턴·신입 구분과 필수 자격",
+      "채용형·연계형·전환형이라면 전환 조건",
+      "공고의 업무 한 줄과 직접 수행한 경험 하나를 메모 (이력서·자소서에 활용)",
+      "실제 하지 않은 행동이나 확인되지 않은 성과는 넣지 않기"
+    ]
+  },
+  "faq": [
+    {
+      "q": "공고 링크가 열리지 않아요.",
+      "a": "공고 옆 '대체 링크'를 눌러 확인해 주세요."
+    },
+    {
+      "q": "공고가 이미 마감됐어요.",
+      "a": "공고는 조기 마감되거나 일정이 변경될 수 있어요. 지원 전 기업 채용 페이지에서 모집 상태·지원 자격·마감 시각을 확인해 주세요. 더 많은 공고는 3번의 추천 사이트 10곳에서 찾아볼 수 있어요."
+    }
+  ],
+  "end": {
+    "label": "CareerMizing",
+    "title": "취업 준비의 시작부터 끝까지, 커리어마이징.",
+    "text": "관심 공고를 골랐다면, 공고의 업무와 연결할 내 경험부터 정리해 보세요.",
+    "button": "커리어마이징 무료로 시작하기"
+  },
+  "disclaimer": "※ 본 자료는 2026년 12월 3일 게시물 기준으로 정리한 정보 제공용 자료입니다. 공고는 조기 마감되거나 일정이 변경될 수 있으며, 최종 기준은 각 기업의 채용 페이지를 따릅니다.",
+  "cta": {
+    "utm": {
+      "source": "meta",
+      "medium": "dm",
+      "campaign": "인턴_신입_공고20",
+      "content": "직무별_공고_자료집"
+    },
+    "header": {
+      "text": "무료로 시작하기",
+      "page": "experience"
+    },
+    "bottom": {
+      "page": "experience"
+    },
+    "sticky": {
+      "title": "📝 마감 전에 자소서 초안부터 준비하세요",
+      "sub": "커리어마이징 자기소개서에서 지원할 기업에 맞춰 준비할 수 있어요.",
+      "button": "무료로 시작하기",
+      "page": "cover-letter"
+    }
+  }
+}
